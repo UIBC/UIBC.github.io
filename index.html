@@ -94,6 +94,10 @@ footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);font-si
 <li><a href="https://github.com/zhaoxinghua09-cell/uibc-core">Reference verifier (uibc-core)</a> — seals packages and returns a verdict; on PyPI as <code>uibc-core</code>.</li>
 </ul>
 
+<h2>What the gate actually checks</h2>
+<p>Six packages, eight expectation rows. Four rows must pass. Two must fail — one line appended after sealing, one file removed while the index still declares it. Two must return INCONCLUSIVE — no seal at all, and a manifest that declares <code>status: PASS</code> with no seal behind it. If a verifier ever upgrades either of those two, the gate exits non-zero.</p>
+<p>That last pair is the part worth reading twice: a verifier that says PASS on a self-declaration cannot tell signed from unsigned. Ours is required by a test to refuse.</p>
+
 <h2>Status</h2>
 <p>Draft 00 is <strong>non-normative</strong> and has been submitted to no standards body. There is no certification, no compliance mark and no conformance claim. External run receipts recorded so far: zero. If you want to change that, run the vectors and tell us what happened — a FAIL from you is more useful than a PASS from us.</p>
 
