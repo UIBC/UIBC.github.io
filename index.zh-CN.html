@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UIBC —— 统一完整性边界校验</title>
+<meta name="description" content="UIBC 把智能体的身份、生命周期与行为证据封成一个哈希承诺的包，仅凭字节给出 PASS / FAIL / INCONCLUSIVE 三种结论。draft 00，非规范性文本，未提交任何标准组织。">
+<link rel="canonical" href="https://uibc.github.io/index.zh-CN.html">
+<link rel="alternate" hreflang="en" href="https://uibc.github.io/">
+<style>
+body{margin:0;background:#fff;color:#111;font:16px/1.8 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans SC","Microsoft YaHei",sans-serif}
+main{max-width:760px;margin:0 auto;padding:64px 24px 96px}
+h1{font-size:30px;line-height:1.35;margin:0 0 8px;letter-spacing:-.01em}
+.sub{color:#555;font-size:15px;margin:0 0 36px}
+h2{font-size:18px;margin:40px 0 10px;padding-top:20px;border-top:1px solid #e3e3e3}
+p{margin:0 0 16px}
+code{font:13px/1.5 ui-monospace,Menlo,Consolas,monospace;background:#f6f6f6;padding:2px 5px;border-radius:3px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid #e3e3e3}
+th{font-weight:600;font-size:13px;color:#555}
+ul{margin:0 0 16px;padding-left:20px}li{margin:6px 0}
+a{color:#0b57d0;text-decoration:none}a:hover{text-decoration:underline}
+.note{background:#fafafa;border:1px solid #e3e3e3;border-radius:6px;padding:16px 18px;font-size:15px}
+footer{margin-top:52px;padding-top:18px;border-top:1px solid #e3e3e3;font-size:13px;color:#555}
+</style>
+</head>
+<body>
+<main>
+<h1>UIBC —— 统一完整性边界校验</h1>
+<p class="sub">仅凭字节，检查智能体留下了什么；查不出时，就明说查不出。</p>
+
+<p>UIBC（Unified Integrity Boundary Check）把智能体的身份、生命周期与行为证据绑定成一个哈希承诺的包，再配一套校验程序，只给三种结论：<strong>PASS</strong>、<strong>FAIL</strong>、<strong>INCONCLUSIVE</strong>。</p>
+
+<h2>三种结论的含义</h2>
+<table>
+<tr><th>结论</th><th>含义</th></tr>
+<tr><td><code>PASS</code></td><td>在所声明的证据边界内未发现违规。在开放（未钉住公钥）模式下，这只意味着字节自洽，不意味着包由持有者产出。</td></tr>
+<tr><td><code>FAIL</code></td><td>某个具名检查被触发。</td></tr>
+<tr><td><code>INCONCLUSIVE</code></td><td>凭所给材料无法判定；永不上调为 PASS。</td></tr>
+</table>
+
+<h2>写在纸面上的边界</h2>
+<p class="note">用另一把钥匙重新封的包，在开放模式下会"自证通过"；钉住持有者公钥是唯一能抓住它的手段。<strong>任何不提"是否钉了钥匙"的 PASS，都只是半个结论。</strong></p>
+
+<h2>它不是</h2>
+<ul>
+<li>不是标准组织、认证机构或认可机构</li>
+<li>不是评分、排名或信任分服务</li>
+<li>不是透明日志运营方，也不是一次安全审计</li>
+<li>不能证明智能体行为正确、安全，也不能证明其记录输入为真</li>
+</ul>
+
+<h2>状态</h2>
+<p>draft 00 为<strong>非规范性</strong>文本，未提交任何标准组织；没有认证、没有合规标识、没有一致性声明。目前记录在案的外部实跑回执为零——如果你想改变这一点，跑一遍向量集并告诉我们结果：来自你的一个 FAIL，比来自我们的一个 PASS 更有用。</p>
+
+<h2>相关页面</h2>
+<p><a href="terminology.html">术语与改名记录</a>（英文） · <a href="not-this-uibc.html">同名的其他实体</a>（英文） · <a href="index.html">English</a></p>
+
+<footer>UIBC 是同一作者更广泛工作中的一项；本项目自身的范围是字节级完整性校验。</footer>
+</main>
+</body>
+</html>
