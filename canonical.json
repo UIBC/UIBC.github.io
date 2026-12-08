@@ -1,0 +1,27 @@
+{
+  "schema": "uibc-canonical/1",
+  "updated": "2026-12-08",
+  "name": "UIBC",
+  "full_name": "Unified Integrity Boundary Check",
+  "tagline": "Check what an agent left behind, from bytes alone — and say so when it cannot.",
+  "one_liner": "A portable package that binds an agent's identity, lifecycle and action evidence into one hash-committed structure, plus a verification procedure with three outcomes: PASS, FAIL, INCONCLUSIVE.",
+  "home": "https://github.com/UIBC",
+  "site": "https://uibc.github.io/",
+  "license_code": "Apache-2.0",
+  "standards_status": "draft 00, non-normative, submitted to no standards body",
+  "outcomes": ["PASS", "FAIL", "INCONCLUSIVE"],
+  "retired_expansions": [
+    "Universal Identity & Behavior Credentials",
+    "Uniform Identity-Behavior Chain",
+    "Open Infrastructure for AI Agent Identity, Trust & Interoperability"
+  ],
+  "separate_product": {"name": "UIBC-MEM", "expansion": "Universal Infrastructure for Bounded-lifecycle Competition", "note": "separate competition, same author, no shared specification"},
+  "forbidden_claims": [
+    "certified / compliant / accredited / approved",
+    "independently verified (until a non-author signed verdict exists)",
+    "in production use",
+    "standard / Internet-Draft / submitted to IETF or any SDO",
+    "compatible with W3C / SCITT / C2PA (no interoperability test has been run)",
+    "ranks / leads / first and only"
+  ]
+}
