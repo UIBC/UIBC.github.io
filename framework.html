@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UIBC framework — package, verdicts, scope</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="description" content="What UIBC is: a portable evidence package for an agent's identity, lifecycle and action evidence; three verdicts — PASS, FAIL, INCONCLUSIVE; and a result_scope that limits every claim.">
+<link rel="canonical" href="https://uibc.github.io/framework.html">
+<meta property="og:title" content="UIBC framework — package, verdicts, scope">
+<meta property="og:description" content="A small contract with three outcomes and a boundary. What UIBC claims, and what it does not.">
+<meta property="og:url" content="https://uibc.github.io/framework.html">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","name":"What is UIBC?","headline":"UIBC framework — package, verdicts, scope","url":"https://uibc.github.io/framework.html","dateModified":"2026-12-20","isPartOf":{"@type":"WebSite","name":"UIBC — Unified Integrity Boundary Check","url":"https://uibc.github.io/"},"about":"UIBC — Unified Integrity Boundary Check"}</script>
+<link rel="stylesheet" href="guide.css">
+</head>
+<body><main>
+<nav class="guide" aria-label="UIBC guide"><a href="start.html">Start here</a><a href="framework.html" aria-current="page">Framework</a><a href="status.html">Status</a><a href="adoption.html">Adoption</a><a href="./">Portal</a></nav>
+<h1>What UIBC is.</h1>
+<p class="sub">A portable evidence package plus a verification procedure. The procedure returns three outcomes, each tied to a declared <code>result_scope</code>.</p>
+
+<h2>The object</h2>
+<p>UIBC (Unified Integrity Boundary Check) binds three things into one hash-committed structure:</p>
+<ul>
+<li><strong>Identity</strong> — the agent or actor the evidence is about.</li>
+<li><strong>Lifecycle</strong> — the recorded states and transitions of that actor.</li>
+<li><strong>Action evidence</strong> — the actions claimed to have happened, with their hashes and links.</li>
+</ul>
+<p>An optional seal can bind the package to an owner's key. Verification can run from the bytes alone, offline; no server is trusted for the result. The verifier reads the package and checks the named rules. It does not paint a safety score on top.</p>
+
+<h2 id="outcomes">Three outcomes</h2>
+<table>
+<tr><th>Outcome</th><th>Meaning</th></tr>
+<tr><td><code>PASS</code></td><td>Within the declared evidence boundary, no named violation was found. In open (unpinned) mode this means the bytes are internally consistent — not that the owner produced them.</td></tr>
+<tr><td><code>FAIL</code></td><td>A named check was triggered. The result should name the check, not just a color.</td></tr>
+<tr><td><code>INCONCLUSIVE</code></td><td>The supplied material cannot support a decision. It is never upgraded to PASS.</td></tr>
+</table>
+
+<h2 id="scope">Result scope is part of the result</h2>
+<p><strong>What a PASS means — and nothing more:</strong> the checks run inside the declared scope found no violation. It does not say the action was good, safe, lawful or true; it does not authenticate an issuer unless the scope and key pinning do so; it does not prove that evidence outside the scope exists.</p>
+<p>That boundary travels with the outcome. A quoted <code>PASS</code> without its <code>result_scope</code> is incomplete. A changed byte or a tampered field can flip the verdict; missing required observations lead to <code>INCONCLUSIVE</code>, not a silent pass.</p>
+
+<h2>The LGD position</h2>
+<p>UIBC is the executable check layer of the LGD framework — <strong>register, evidence, gate</strong> (有籍 · 有证 · 有门禁). Registered means a record exists; evidenced means an artifact and a check exist; gated means a decision was made under a stated scope. None means “certified.” <a href="https://github.com/zhaoxinghua09-cell/lgd-theory">Read the LGD theory →</a></p>
+
+<h2>The honest status</h2>
+<ul>
+<li>The specification is <strong>Draft 00, non-normative</strong>, not an RFC and submitted to no standards body.</li>
+<li>The reference implementation is <code>uibc-core</code>; see <a href="status.html">Status</a> for version and current evidence.</li>
+<li>No certificate, conformance mark, or compliance statement is offered. Passing the vectors is not certification.</li>
+</ul>
+<p class="note"><strong>What UIBC is not:</strong> not an AI safety score, not a trust badge, not a substitute for legal or domain review, and not a claim that a recorded claim is true. It tells you what the supplied evidence can and cannot support.</p>
+
+<h2>Read the contract and challenge it</h2>
+<div class="actions"><a class="btn primary" href="https://github.com/UIBC/spec">Specification →</a><a class="btn" href="https://github.com/UIBC/vectors">Vectors →</a><a class="btn" href="https://github.com/UIBC/uibc-core">uibc-core →</a><a class="btn" href="start.html">Try it →</a></div>
+<p class="small">If a rule and a vector disagree, report the exact case: file, commit, command, expected and got. <a href="https://github.com/UIBC/uibc-core/issues">Open an issue →</a></p>
+<footer>UIBC — Unified Integrity Boundary Check · Draft 00, non-normative. <a href="./">Portal</a> · <a href="framework.html">Framework</a> · <a href="status.html">Status</a></footer>
+</main></body></html>
