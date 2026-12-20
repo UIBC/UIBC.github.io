@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>UIBC —— 统一完整性边界校验</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="description" content="UIBC 把智能体的身份、生命周期与行为证据封成一个哈希承诺的包，仅凭字节给出 PASS / FAIL / INCONCLUSIVE 三种结论。draft 00，非规范性文本，未提交任何标准组织。">
 <link rel="canonical" href="https://uibc.github.io/index.zh-CN.html">
 <link rel="alternate" hreflang="en" href="https://uibc.github.io/">
@@ -23,6 +24,8 @@ th{font-weight:600;font-size:13px;color:#555}
 ul{margin:0 0 16px;padding-left:20px}li{margin:6px 0}
 a{color:#0b57d0;text-decoration:none}a:hover{text-decoration:underline}
 .note{background:#fafafa;border:1px solid #e3e3e3;border-radius:6px;padding:16px 18px;font-size:15px}
+.cta{margin:-20px 0 34px;font-size:17px;line-height:1.9}
+.cta a{font-weight:600}
 footer{margin-top:52px;padding-top:18px;border-top:1px solid #e3e3e3;font-size:13px;color:#555}
 </style>
 </head>
@@ -30,6 +33,7 @@ footer{margin-top:52px;padding-top:18px;border-top:1px solid #e3e3e3;font-size:1
 <main>
 <h1>UIBC —— 统一完整性边界校验</h1>
 <p class="sub">仅凭字节，检查智能体留下了什么；查不出时，就明说查不出。</p>
+<p class="cta"><a href="https://uibc.github.io/uibc-core/verify.html"><strong>在浏览器里验一个包 →</strong></a> · <a href="https://github.com/UIBC/uibc-core#verify">跑离线语料 →</a> · <a href="https://pypi.org/project/uibc-core/">pip install uibc-core →</a> · <a href="https://github.com/UIBC/uibc-core/blob/main/docs/zh-guide.md">五分钟中文导读 →</a></p>
 
 <p>UIBC（Unified Integrity Boundary Check）把智能体的身份、生命周期与行为证据绑定成一个哈希承诺的包，再配一套校验程序，只给三种结论：<strong>PASS</strong>、<strong>FAIL</strong>、<strong>INCONCLUSIVE</strong>。</p>
 
@@ -57,7 +61,7 @@ footer{margin-top:52px;padding-top:18px;border-top:1px solid #e3e3e3;font-size:1
 <p>最后这两行值得多读一遍：对着自我声明就报 PASS 的校验器，分不出已签名和未签名。我们这套被一条测试强制要求拒绝。</p>
 
 <h2>状态</h2>
-<p>draft 00 为<strong>非规范性</strong>文本，未提交任何标准组织；没有认证、没有合规标识、没有一致性声明。目前记录在案的外部实跑回执为零——如果你想改变这一点，跑一遍向量集并告诉我们结果：来自你的一个 FAIL，比来自我们的一个 PASS 更有用。</p>
+<p>draft 00 为<strong>非规范性</strong>文本，未提交任何标准组织；没有认证、没有合规标识、没有一致性声明。当前参考实现为 <code>uibc-core</code> v0.5.8，并带一个 58 例的离线语料包。<strong>两个外部验证节点</strong>已在各自机器上回传具名回执；其证据能说明什么、不能说明什么，见<a href="https://github.com/UIBC/uibc-core/blob/main/EVIDENCE-INDEX.md">证据索引</a>。其余为自跑。如果你想改变这一点，跑一遍向量集并告诉我们结果：来自你的一个 FAIL，比来自我们的一个 PASS 更有用。</p>
 
 <h2>相关页面</h2>
 <p><a href="terminology.html">术语与改名记录</a>（英文） · <a href="not-this-uibc.html">同名的其他实体</a>（英文） · <a href="index.html">English</a></p>
