@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UIBC status — what is verified and what is open</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="description" content="UIBC status on 2026-12-20: reference implementation v0.5.8, 58-case offline archive, 2 external verification nodes, AER-1 1.6.2 replay 144/144; external citations 0 and adoption 0. No certification claim.">
+<link rel="canonical" href="https://uibc.github.io/status.html">
+<meta property="og:title" content="UIBC status — what is verified and what is open">
+<meta property="og:description" content="Measured snapshot: implementation, archive, external nodes, AER-1 replay, and the open adoption gap.">
+<meta property="og:url" content="https://uibc.github.io/status.html">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"UIBC status","url":"https://uibc.github.io/status.html","description":"Status snapshot for UIBC on 2026-12-20. No certification is claimed.","isPartOf":{"@type":"WebSite","name":"UIBC — Unified Integrity Boundary Check","url":"https://uibc.github.io/"}}</script>
+<link rel="stylesheet" href="guide.css">
+</head>
+<body><main>
+<nav class="guide" aria-label="UIBC guide"><a href="start.html">Start here</a><a href="framework.html">Framework</a><a href="status.html" aria-current="page">Status</a><a href="adoption.html">Adoption</a><a href="./">Portal</a></nav>
+<h1>Status, not a scorecard.</h1>
+<p class="sub">A snapshot of the public record on <strong>2026-12-20</strong>. Linked sources win if they differ; a changing number should not be frozen in a slogan.</p>
+
+<h2>What exists now</h2>
+<div class="tablewrap">
+<table>
+<tr><th>Item</th><th>Public state</th><th>Where to check</th></tr>
+<tr><td>Specification</td><td><strong>Draft 00, non-normative</strong>; not submitted to a standards body.</td><td><a href="https://github.com/UIBC/spec">UIBC/spec</a></td></tr>
+<tr><td>Reference implementation</td><td><code>uibc-core</code> <strong>v0.5.8</strong></td><td><a href="https://github.com/UIBC/uibc-core">UIBC/uibc-core</a> · <a href="https://pypi.org/project/uibc-core/">PyPI</a></td></tr>
+<tr><td>Offline archive</td><td><strong>58-case</strong> archive; runnable with the reference verifier.</td><td><a href="https://github.com/UIBC/uibc-core/blob/main/QUICKSTART.md">Quickstart</a> · <a href="https://github.com/UIBC/uibc-core#verify">#verify</a></td></tr>
+<tr><td>External verification nodes</td><td><strong>2</strong> named external operators returned receipts; not adoption and not a random sample.</td><td><a href="https://github.com/UIBC/uibc-core/blob/main/docs/EXTERNAL-NODES.md">EXTERNAL-NODES</a> · <a href="https://zhaoxinghua09-cell.github.io/lgd-hub/verification.html">public ledger</a></td></tr>
+<tr><td>AER-1 replay</td><td><strong>144/144</strong> vectors against kit <strong>1.6.2</strong> (49/49 replay + 95/95 receipt verifier). Standalone tools; not an AER-1 certification.</td><td><a href="https://github.com/UIBC/uibc-core/blob/main/docs/AER1-REPLAY-1.6.2.md">AER1-REPLAY-1.6.2</a></td></tr>
+<tr><td>Class-level crosswalk</td><td>33 COVERED + 1 PARTIAL on the earlier <strong>v1.5.7</strong> class map — not full conformance.</td><td><a href="https://github.com/UIBC/uibc-core/blob/main/docs/AER1-CROSSWALK-RESULT.md">Crosswalk result</a></td></tr>
+<tr><td>External machine reviews</td><td><strong>7</strong> — model reviews, explicitly <code>reviewer_type=machine</code>; not human third-party review.</td><td><a href="https://github.com/UIBC/uibc-core/blob/main/EVIDENCE-INDEX.md">EVIDENCE-INDEX</a></td></tr>
+<tr><td>External citations / adoption</td><td><strong>0</strong> external document citations · <strong>0</strong> adoption by any group · <strong>0</strong> unrelated independent reproductions.</td><td><a href="https://github.com/UIBC/uibc-core/blob/main/EVIDENCE-INDEX.md">EVIDENCE-INDEX</a></td></tr>
+</table>
+</div>
+
+<h2>What to trust — and how to check</h2>
+<ul>
+<li><strong>Bytes over claims.</strong> Use the <a href="https://uibc.github.io/uibc-core/verify.html">browser verifier</a> or run the <a href="https://github.com/UIBC/uibc-core#verify">offline corpus</a>. A result names the scope where it applies.</li>
+<li><strong>See the raw record.</strong> Per-level evidence lives in <a href="https://github.com/UIBC/uibc-core/blob/main/EVIDENCE-INDEX.md">EVIDENCE-INDEX.md</a>, not in a headline.</li>
+<li><strong>Statuses are dated.</strong> This page is a snapshot; the repo is canonical. If a number changed there, refresh this page before quoting it.</li>
+</ul>
+
+<h2>What remains open</h2>
+<ul>
+<li>No external citations or named pilots are established; adoption is <strong>0</strong> in the record.</li>
+<li>No conformance mark, certification or standards-body status. Draft 00 is non-normative.</li>
+<li>AER-1 is an individual Internet-Draft, not a standard; our 144/144 replay is not a claim of ecosystem adoption.</li>
+<li>The external nodes are two invited, related operators — execution evidence, not disinterested audits.</li>
+</ul>
+<p class="note"><strong>How to read this without overclaiming:</strong> the strongest true sentence is “UIBC has a public reference implementation, an executable archive and two recorded external execution receipts.” It is not “UIBC is certified” or “adopted.”</p>
+<div class="actions"><a class="btn primary" href="https://github.com/UIBC/uibc-core/blob/main/EVIDENCE-INDEX.md">Read the evidence index →</a><a class="btn" href="https://github.com/UIBC/uibc-core/blob/main/STATUS.md">Repository STATUS →</a><a class="btn" href="adoption.html">Adoption page →</a></div>
+<footer>UIBC — Unified Integrity Boundary Check · Snapshot 2026-12-20. <a href="./">Portal</a> · <a href="framework.html">Framework</a> · <a href="start.html">Start</a></footer>
+</main></body></html>

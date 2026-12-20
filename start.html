@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Start here — UIBC in five minutes</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="description" content="Choose a UIBC path: verify a package in the browser, run the offline corpus, read the spec, or examine the current evidence. No account or API key for the browser verifier.">
+<link rel="canonical" href="https://uibc.github.io/start.html">
+<meta property="og:title" content="Start here — UIBC">
+<meta property="og:description" content="Verify a package in the browser, run the offline corpus, or read the spec. One claim at a time.">
+<meta property="og:url" content="https://uibc.github.io/start.html">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Start here — UIBC in five minutes","url":"https://uibc.github.io/start.html","description":"Three practical ways to start with UIBC, and what each result does not mean.","isPartOf":{"@type":"WebSite","name":"UIBC — Unified Integrity Boundary Check","url":"https://uibc.github.io/"}}</script>
+<link rel="stylesheet" href="guide.css">
+</head>
+<body><main>
+<nav class="guide" aria-label="UIBC guide"><a href="start.html" aria-current="page">Start here</a><a href="framework.html">Framework</a><a href="status.html">Status</a><a href="adoption.html">Adoption</a><a href="./">Portal</a></nav>
+<h1>Start with one claim.</h1>
+<p class="sub">Choose the door closest to what you already have. The browser verifier needs no account, no API key and no install.</p>
+<div class="actions"><a class="btn primary" href="https://uibc.github.io/uibc-core/verify.html">Open the browser verifier →</a><a class="btn" href="https://github.com/UIBC/uibc-core#verify">Run the offline corpus →</a><a class="btn" href="https://github.com/UIBC/uibc-core/blob/main/QUICKSTART.md">Read the quickstart →</a></div>
+
+<h2>I have a package or a test claim</h2>
+<div class="grid">
+<article class="card"><h3>Fast path — browser</h3><p>Open the verifier, load the provided sample or your package, and inspect the result. You get one of three outcomes with its scope:</p><p><code>PASS</code> · <code>FAIL</code> · <code>INCONCLUSIVE</code></p><p><a href="https://uibc.github.io/uibc-core/verify.html">Verify from bytes →</a></p></article>
+<article class="card"><h3>Offline path — corpus + CLI</h3><p>Install <code>uibc-core</code> from PyPI, run the commands in the quickstart, and check the 58-case archive rather than taking our word for it.</p><p><code>pip install uibc-core</code></p><p><a href="https://github.com/UIBC/uibc-core/blob/main/QUICKSTART.md">5-minute quickstart →</a> · <a href="https://pypi.org/project/uibc-core/">PyPI →</a></p></article>
+<article class="card"><h3>Build or test a verifier</h3><p>Read the non-normative spec, then run the executable vectors. A disagreement is useful: report it with the exact case and bytes.</p><p><a href="https://github.com/UIBC/spec">Specification →</a> · <a href="https://github.com/UIBC/vectors">Vectors →</a> · <a href="https://github.com/UIBC/uibc-core">Reference implementation →</a></p></article>
+</div>
+
+<h2>What you will see</h2>
+<table>
+<tr><th>Outcome</th><th>Read it as</th></tr>
+<tr><td><code>PASS</code></td><td>Inside the declared evidence scope, no named check failed. In open/unpinned mode this means bytes are internally consistent — not that the owner produced them.</td></tr>
+<tr><td><code>FAIL</code></td><td>A named check was triggered. Read the reason and the scope before drawing a conclusion.</td></tr>
+<tr><td><code>INCONCLUSIVE</code></td><td>The supplied material is not enough to decide. It is never promoted to PASS.</td></tr>
+</table>
+<p class="note"><strong>PASS is scoped.</strong> It is not a general safety certificate, an issuer authentication, or permission for a use. See <a href="framework.html#outcomes">what each outcome means and does not mean</a>.</p>
+
+<h2>If you want the wider picture</h2>
+<ul>
+<li><a href="framework.html">Framework</a> — package, three outcomes, result scope, and the boundary.</li>
+<li><a href="status.html">Status</a> — what exists today, which claims are verified, and what remains open.</li>
+<li><a href="adoption.html">Adoption</a> — what we record as adoption, and why downloads and stars are not adoption.</li>
+<li><a href="https://zhaoxinghua09-cell.github.io/lgd-hub/flywheel.html">LGD ecosystem flywheel</a> — how UIBC connects to the rest of the evidence chain.</li>
+</ul>
+<p class="small">Found a defect or a failed vector? Use the repository's issue tracker with the command, environment, commit and exact bytes. A FAIL from an outside run is more useful than a PASS from us.</p>
+<footer>UIBC — Unified Integrity Boundary Check · Draft 00, non-normative, submitted to no standards body. <a href="./">Portal</a> · <a href="https://github.com/UIBC">GitHub</a></footer>
+</main></body></html>
