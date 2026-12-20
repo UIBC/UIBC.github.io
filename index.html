@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>UIBC — Unified Integrity Boundary Check</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="description" content="UIBC (Unified Integrity Boundary Check) binds an agent's identity, lifecycle and action evidence into one hash-committed package, and returns PASS, FAIL or INCONCLUSIVE from bytes alone. Draft 00, non-normative, submitted to no standards body.">
 <link rel="canonical" href="https://uibc.github.io/">
 <link rel="alternate" hreflang="en" href="https://uibc.github.io/">
@@ -58,6 +59,8 @@ a{color:#0b57d0;text-decoration:none}
 a:hover{text-decoration:underline}
 .tag{display:inline-block;font:12px/1 ui-monospace,monospace;border:1px solid var(--line);border-radius:4px;padding:5px 7px;margin-right:6px;color:var(--mid)}
 .note{background:#fafafa;border:1px solid var(--line);border-radius:6px;padding:16px 18px;font-size:15px;color:#333}
+.cta{margin:-20px 0 34px;font-size:17px;line-height:1.9}
+.cta a{font-weight:600}
 footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);font-size:13px;color:var(--mid)}
 </style>
 </head>
@@ -65,6 +68,7 @@ footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);font-si
 <main>
 <h1>UIBC — Unified Integrity Boundary Check</h1>
 <p class="sub">Check what an agent left behind, from bytes alone — and say so when it cannot.</p>
+<p class="cta"><a href="https://uibc.github.io/uibc-core/verify.html"><strong>Try the browser verifier →</strong></a> · <a href="https://github.com/UIBC/uibc-core#verify">Run the offline corpus →</a> · <a href="https://pypi.org/project/uibc-core/">pip install uibc-core →</a> · <a href="https://github.com/UIBC/uibc-core/blob/main/docs/zh-guide.md">中文五分钟导读 →</a></p>
 
 <p>UIBC is a portable package that binds an agent's identity, lifecycle and action evidence into one hash-committed structure, plus a verification procedure with three outcomes: <strong>PASS</strong>, <strong>FAIL</strong>, <strong>INCONCLUSIVE</strong>.</p>
 
@@ -94,7 +98,7 @@ footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);font-si
 <li><a href="https://github.com/UIBC/spec">Specification</a> — normative text in draft form: what a package must contain, what verification may conclude, and what it does not conclude.</li>
 <li><a href="https://github.com/UIBC/vectors">Test vectors</a> — executable fixtures plus an expectation gate that runs offline, with fixture hashes frozen.</li>
 <li><a href="https://github.com/UIBC/uibc-bench">Bench</a> — conformance, security, regression and interoperability harness with a public baseline; an instrument, not a report.</li>
-<li><a href="https://github.com/zhaoxinghua09-cell/uibc-core">Reference verifier (uibc-core)</a> — seals packages and returns a verdict; on PyPI as <code>uibc-core</code>.</li>
+<li><a href="https://github.com/UIBC/uibc-core">Reference verifier (uibc-core)</a> — seals packages and returns a verdict; on PyPI as <code>uibc-core</code>; <a href="https://github.com/UIBC/uibc-core/blob/main/QUICKSTART.md">5-minute quickstart</a>.</li>
 </ul>
 
 <h2>What the gate actually checks</h2>
@@ -102,7 +106,7 @@ footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);font-si
 <p>That last pair is the part worth reading twice: a verifier that says PASS on a self-declaration cannot tell signed from unsigned. Ours is required by a test to refuse.</p>
 
 <h2>Status</h2>
-<p>Draft 00 is <strong>non-normative</strong> and has been submitted to no standards body. There is no certification, no compliance mark and no conformance claim. External run receipts recorded so far: zero. If you want to change that, run the vectors and tell us what happened — a FAIL from you is more useful than a PASS from us.</p>
+<p>Draft 00 is <strong>non-normative</strong> and has been submitted to no standards body. There is no certification, no compliance mark and no conformance claim. The reference implementation is <code>uibc-core</code> v0.5.8, with a 58-case offline archive. <strong>Two external verification nodes</strong> have returned named receipts from separate machines; what they do and do not establish is recorded in the <a href="https://github.com/UIBC/uibc-core/blob/main/EVIDENCE-INDEX.md">evidence index</a>. The rest is self-run. If you want to change that, run the vectors and tell us what happened — a FAIL from you is more useful than a PASS from us.</p>
 
 <h2>Terminology</h2>
 <p>The acronym is fixed; the expansion was narrowed once, and the change is recorded rather than silently applied. See <a href="terminology.html">terminology</a> and <a href="not-this-uibc.html">other things called UIBC</a>.</p>
